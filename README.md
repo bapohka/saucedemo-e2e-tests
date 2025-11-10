@@ -37,9 +37,9 @@ To run tests one by one, limit the number of workers to 1.
 npx playwright test --workers=1
 ```
 ### Run tests in headed mode
-To watch the browser execute the tests, use the `--headed` flag.
+To watch the browser execute the tests with timeouts to catch what happens, use the `--headed` flag and launch timing test file.
 ```bash
-npx playwright test --headed
+npx playwright test/purchase_timing.spec.ts --headed
 ```
 ### Run a specific test file
 ```bash
